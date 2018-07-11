@@ -8,7 +8,7 @@ Key points:
 
 * **Process data sequentially:** random access is useless if we want to analyze big files.
 
-* **Doesn't feet well for: **
+* **Doesn't feet well for:**
 1) iterative problems
  2) recursive problems
  3) stream data processing
@@ -34,11 +34,11 @@ Basic architecture:
 
 ##### Measures
 
-we define scalability among two dimensions:
+we define **scalability** among three dimensions:
 
-* data: if the data increase, how the execution time grows? 
-* resources: if the number of nodes increase, how the execution grows?
-* network: how much data must be sent over the network? sometimes neglible, it depents on the mapreduce algorithm. The link speed is 1Gbps.
+* **data**: if the data increase, how the execution time grows? 
+* **resources**: if the number of nodes increase, how the execution grows?
+* **network**: how much data must be sent over the network? sometimes neglible, it depents on the mapreduce algorithm. The link speed is 1Gbps.
 
 
 
